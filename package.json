@@ -1,0 +1,25 @@
+{
+  "name": "hydra-legacy-demo",
+  "version": "1.0.0",
+  "description": "Legacy monolithic application for Hydra modernization demonstration",
+  "main": "legacy_app.js",
+  "scripts": {
+    "test": "node test_legacy.js",
+    "start": "node legacy_app.js",
+    "demo": "node demo_modernization.js"
+  },
+  "keywords": [
+    "hydra",
+    "modernization",
+    "legacy",
+    "refactoring",
+    "shadow-router"
+  ],
+  "author": "IBM Bob Dev Day Hackathon 2026",
+  "license": "MIT",
+  "dependencies": {},
+  "devDependencies": {},
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}

@@ -1,0 +1,28 @@
+[
+  {
+    "timestamp": "2026-05-02T00:43:56.283Z",
+    "function": "processUserData",
+    "legacy_hash": "d53bd6be51d51c643ae42d02ac4d718ac5919742938f6bdcc981c10a1834b44d",
+    "modern_hash": "d53bd6be51d51c643ae42d02ac4d718ac5919742938f6bdcc981c10a1834b44d",
+    "parity_status": "MATCH",
+    "legacy_time_ms": 1,
+    "modern_time_ms": 0,
+    "performance_delta": -1,
+    "legacy_error": null,
+    "modern_error": null,
+    "args": "[1,{\"email\":\"  TEST@EXAMPLE.COM  \",\"phone\":\"1234567890\",\"birthdate\":\"1990-01-15\"}]"
+  },
+  {
+    "timestamp": "2026-05-02T00:43:56.284Z",
+    "function": "processUserData",
+    "legacy_hash": "d53bd6be51d51c643ae42d02ac4d718ac5919742938f6bdcc981c10a1834b44d",
+    "modern_hash": "d53bd6be51d51c643ae42d02ac4d718ac5919742938f6bdcc981c10a1834b44d",
+    "parity_status": "MATCH",
+    "legacy_time_ms": 0,
+    "modern_time_ms": 0,
+    "performance_delta": 0,
+    "legacy_error": null,
+    "modern_error": null,
+    "args": "[2,{\"email\":\"user@test.com\",\"phone\":\"19876543210\",\"address\":{\"street\":\"123 Main St\",\"city\":\"TestCity"
+  }
+]
